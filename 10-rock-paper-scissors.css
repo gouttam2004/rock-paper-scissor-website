@@ -1,0 +1,30 @@
+body{
+      background-color: rgb(25, 25, 25);
+      color: white;
+      font-family: Arial;
+    }
+
+    .move-icon{
+      height: 80px;
+      border-radius: 50%;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .move-button {
+      background-color: rgb(25, 25, 25);
+      /* border: 1px solid white; */
+      border-radius: 50%;
+      bordeR: none;
+
+      margin: 10px;
+      width: 80px;
+      height: 80px;
+      cursor: pointer;
+    }
+
+    .result {
+      font-size: 25px;
+      font-weight: bold;
+      margin-top: 40px;
+    }
